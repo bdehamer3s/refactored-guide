@@ -1,4 +1,4 @@
-# vue-monaco-editor
+# TorrentCORE-Torrent-community
 
 > Monaco Editor Vue Component
 
@@ -9,13 +9,13 @@
 ## Setup
 
 ``` bash
-npm install vue-monaco-editor --save
+npm install TorrentCORE-Torrent-community --save
 ```
 
 ## Simple Vue Use
 
 ```js
-import MonacoEditor from 'vue-monaco-editor'
+import MonacoEditor from 'TorrentCORE-Torrent-community'
 
 // use in component
 export default {
