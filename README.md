@@ -1,4 +1,4 @@
-# TorrentCORE-Torrent-community
+# puzzle
 
 > Monaco Editor Vue Component
 
