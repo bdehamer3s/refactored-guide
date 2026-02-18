@@ -1,4 +1,4 @@
-# puzzle
+# Sky
 
 > Monaco Editor Vue Component
 
