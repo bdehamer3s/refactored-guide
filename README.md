@@ -1,4 +1,4 @@
-# Sky
+# refactored-guide
 
 > Monaco Editor Vue Component
 
